@@ -1,0 +1,36 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Credentials and secrets (NEVER commit these)
+.env
+*.env
+.claudegram.env
+credentials*.json
+secrets*.json
+
+# Debug logs
+/tmp/claudegram-*.log
+
+# Session data (contains message IDs)
+.claudegram-sessions.json
+
+# Local MCP config (contains user-specific paths)
+.mcp.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "claudegram": {
+      "command": "uv",
+      "args": ["run", "--directory", "/CAMINHO/PARA/ClaudeGram", "python", "claudegram_mcp.py"]
+    }
+  }
+}
