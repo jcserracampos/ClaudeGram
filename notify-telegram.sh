@@ -14,6 +14,12 @@ log_debug() {
 
 log_debug "=== Início da execução ==="
 
+# Verifica se notificações estão desabilitadas
+if [ -f ~/.claudegram-disabled ]; then
+    log_debug "Notificações desabilitadas (~/.claudegram-disabled existe)"
+    exit 0
+fi
+
 # Carrega configurações
 if [ -f ~/.claudegram.env ]; then
     source ~/.claudegram.env

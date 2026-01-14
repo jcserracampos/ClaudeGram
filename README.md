@@ -129,6 +129,25 @@ Para sair do modo Telegram, envie: `sair`, `exit` ou `terminal`
                                        └──────────────────┘
 ```
 
+## Desabilitar notificações
+
+Para desabilitar temporariamente as notificações:
+
+```bash
+# Desabilitar
+touch ~/.claudegram-disabled
+
+# Reabilitar
+rm ~/.claudegram-disabled
+```
+
+**Dica:** Adicione aliases ao seu `~/.bashrc` ou `~/.zshrc`:
+
+```bash
+alias tg-off="touch ~/.claudegram-disabled && echo 'Notificações desabilitadas'"
+alias tg-on="rm -f ~/.claudegram-disabled && echo 'Notificações habilitadas'"
+```
+
 ## Limitações
 
 - Mensagens > 4096 caracteres são truncadas (limite do Telegram)
